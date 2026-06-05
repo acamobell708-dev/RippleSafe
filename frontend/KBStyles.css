@@ -1,0 +1,102 @@
+/* Overall page wrapper */
+#scam-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  background-color: transparent;
+}
+
+/* Each scam section */
+.scam-section {
+  background-color:transparent;
+  border-radius: 12px;
+  border: 3px solid #2a2a2a;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+/* Titles */
+.scam-title {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+  color: #111827;
+  background: #e5e7eb;
+  border: 1px solid #474747;
+  padding: 0.35rem 0.75rem;
+  border-radius: 15px;
+  
+}
+
+/* Description block (top) */
+.scam-description {
+  margin-bottom: 1rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  padding-bottom: 0.2rem;
+}
+
+.scam-description h3 {
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+  font-size: 1.15rem;
+  color: #111827;
+}
+
+/* Grid for avoid + checklist (bottom row) */
+.scam-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Boxes inside the grid */
+.scam-avoid,
+.scam-checklist {
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+}
+
+.scam-avoid h3,
+.scam-checklist h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+  color: #111827;
+}
+
+/* Lists */
+.scam-avoid ul,
+.scam-checklist ul {
+  padding-left: 1.1rem;
+  margin: 0;
+}
+
+.scam-avoid li,
+.scam-checklist li {
+  margin-bottom: 0.35rem;
+}
+
+/* Responsive behaviour for smaller screens */
+@media (max-width: 700px) {
+  #scam-page {
+    padding: 1rem;
+    font-size: 0.85px;
+  }
+
+  .scam-section {
+    padding: 1rem;
+  }
+
+  .scam-details-grid {
+    grid-template-columns: 1fr;
+  }
+}

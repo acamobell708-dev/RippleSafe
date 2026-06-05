@@ -1,0 +1,96 @@
+:root {
+  --uhoh-bg: linear-gradient(135deg, #caedff 0%, #e6f6ff 40%, #f7fbff 100%);
+  --uhoh-card: #ffffff;
+  --uhoh-border: #c0e7ff;
+  --uhoh-text: #0d3b66;
+  --uhoh-accent: #d62d2d;
+}
+
+body {
+  background: var(--uhoh-bg);
+}
+
+.uhoh-page {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 140px);
+  padding-right: 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.uhoh-hero {
+  width: 100%;
+  max-width: 780px;
+  display: grid;
+  justify-items: center;
+}
+
+.uhoh-card {
+  width: 100%;
+  background: var(--uhoh-card);
+  border: 1px solid var(--uhoh-border);
+  border-radius: 14px;
+  padding: 2.25rem 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.uhoh-kicker {
+  margin: 0;
+  color: var(--uhoh-accent);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+#uhoh-title {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--uhoh-text);
+}
+
+.uhoh-message {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+.uhoh-subtext {
+  margin: 0;
+  color: #2b2b2b;
+}
+
+.uhoh-button {
+  justify-self: center;
+  min-width: 210px;
+  padding: 0.85rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  background: #0d6efd;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.uhoh-button:hover {
+  background: #0b5ad6;
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.28);
+}
+
+.uhoh-button:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 640px) {
+  .uhoh-card {
+    padding: 1.6rem 1.25rem;
+  }
+
+  #uhoh-title {
+    font-size: 1.65rem;
+  }
+}

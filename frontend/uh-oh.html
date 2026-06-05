@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" id="html" style="font-size: 100%;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uh Oh - RippleSafe</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="uh-oh.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <img src="logo1.png" alt="RippleSafe logo">
+    </div>
+    <nav class="nav-actions" aria-label="Primary">
+      <a class="nav-button" href="index.html">Home</a>
+      <a class="nav-button" href="knowledge-base.html">Knowledge Base</a>
+      <a class="nav-button" href="about-us.html">About Us</a>
+      <a class="nav-button active" href="uh-oh.html">Uh Oh</a>
+    </nav>
+  </header>
+
+  <main class="page-content uhoh-page" aria-labelledby="uhoh-title">
+    <section class="uhoh-hero">
+      <div class="uhoh-card">
+        <p class="uhoh-kicker">This was a test link.</p>
+        <h1 id="uhoh-title">Uh oh, that link was not real.</h1>
+        <p class="uhoh-message">
+          Unfortunately the link you clicked was not real. If this were a real scam, you could have leaked sensitive data,
+          installed a virus, or exposed yourself to other malicious digital threats.
+        </p>
+        <p class="uhoh-subtext">
+          Learn how to spot these tricks so you can stay safe next time.
+        </p>
+        <button class="uhoh-button" type="button" onclick="window.location.href='knowledge-base.html'">
+          Learn about scams
+        </button>
+      </div>
+        <input type="range" id="zoomInput" value="100" min="50" max="200" step="1" oninput="document.getElementById('html').style.fontSize = this.value + '%';">
+    </section>
+  </main>
+</body>
+</html>

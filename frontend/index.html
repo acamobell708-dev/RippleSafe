@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" id="html" style="font-size: 100%;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RippleSafe Index</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <img src="logo1.png" alt="RippleSafe logo">
+    </div>
+    <nav class="nav-actions" aria-label="Primary">
+      <a class="nav-button active" href="index.html">Home</a>
+      <a class="nav-button" href="knowledge-base.html">Knowledge Base</a>
+      <a class="nav-button" href="about-us.html">About Us</a>
+      <a class="nav-button" href="uh-oh.html">Uh Oh</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <h1 id="welcome"><i>Welcome to Ripplesafe, Your one stop guide to learning internet safety!</i></h1>
+
+    <section class="home-grid" aria-label="Email signup and background image grid">
+      <div class="left-grid" aria-label="Email and safety highlights">
+        <section class="tile tile--plain" aria-label="Quick tip">
+          <p class="quick-tip-lead">Protect yourself from<br> online scams - simply <br>& safely.</p>
+        </section>
+
+        <section class="tile email-card" aria-labelledby="email-form-title">
+          <div class="email-card__content">
+            <h2 id="email-form-title">Enter your email to get started</h2>
+            <p class="email-card__lead"><i>Add your email address and first/last name below and click the submitt button:</i></p>
+            <form id="email-capture" class="email-form">
+              <label for="emailInput" class="sr-only">Email address</label>
+              <input type="email" id="emailInput" name="email" placeholder="you@example.com" required>
+              <label for="firstNameInput" class="sr-only">First name</label>
+              <input type="text" id="firstNameInput" name="firstName" placeholder="First name" required>
+              <label for="lastNameInput" class="sr-only">Last name</label>
+              <input type="text" id="lastNameInput" name="lastName" placeholder="Last name" required>
+              <button type="submit" id="emailSubmit">Submitt Email Adress</button>
+            </form>
+            <div id="emailStatus" class="form-status" role="status" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="tile" aria-label="Password advice">
+          <h3>What are we offering</h3>
+          <p id="OfferingGrid"><b>Tailored simulation scam emails:</b> We provide a safe, educational digital-scam training service designed specifically for elderly and vulnerable individuals. Our solution sends realistic—but completely harmless—simulated scam emails that mimic the tactics used by real cybercriminals. When a user clicks a link or interacts with the message, they are redirected to our secure website where we explain the red flags, show why the email was suspicious, and teach how to stay safe online.<br>
+          Our service gives users hands-on experience recognizing scams without any risk, helping them build confidence, improve digital awareness, and reduce the likelihood of falling for real scams in the future. </p>
+          <p id="OfferingGrid"><b>Knowledge Base:</b> We also provide a comprehensive, easy-to-understand knowledge base of common digital scams. This includes examples of real-world scam messages, explanations of how they work, and guidance on what warning signs to look for. The knowledge base is regularly updated and written in clear, accessible language to help elderly and vulnerable users stay informed and better protect themselves online.</p>
+        </section>
+
+        <section class="tile" aria-label="Stay updated">
+          <h3>Stay updated</h3>
+          <p>Check our Knowledge Base weekly for the latest scam alerts and safety walkthroughs.</p>
+        </section>
+          <input type="range" id="zoomInput" value="100" min="50" max="200" step="1" oninput="document.getElementById('html').style.fontSize = this.value + '%';">
+      </div>
+
+      <section class="background-grid" aria-label="Background image grid">
+        <div class="background-grid__panel">
+          <img src="NewCroppedBackground.png" alt="RippleSafe background illustration">
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="functions.js"></script>
+</body>
+</html>
